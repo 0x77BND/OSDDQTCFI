@@ -1,0 +1,1256 @@
+⨯ ./components/birthday-message.tsx:346:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [90m344 |[0m     </div>
+  [90m345 |[0m   )
+[31m[1m>[0m [90m346 |[0m }
+  [90m    |[0m [31m[1m^[0m
+  [90m347 |[0m
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+[browser] ./components/birthday-message.tsx:346:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  344 |     </div>
+  345 |   )
+> 346 | }
+      | ^
+  347 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:346:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  344 |     </div>
+  345 |   )
+> 346 | }
+      | ^
+  347 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:346:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  344 |     </div>
+  345 |   )
+> 346 | }
+      | ^
+  347 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+⨯ ./components/birthday-message.tsx:346:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [90m344 |[0m     </div>
+  [90m345 |[0m   )
+[31m[1m>[0m [90m346 |[0m }
+  [90m    |[0m [31m[1m^[0m
+  [90m347 |[0m
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+⨯ ./components/birthday-message.tsx:346:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [90m344 |[0m     </div>
+  [90m345 |[0m   )
+[31m[1m>[0m [90m346 |[0m }
+  [90m    |[0m [31m[1m^[0m
+  [90m347 |[0m
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+[browser] ./components/birthday-message.tsx:346:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  344 |     </div>
+  345 |   )
+> 346 | }
+      | ^
+  347 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] Uncaught Error: ./components/birthday-message.tsx:346:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  344 |     </div>
+  345 |   )
+> 346 | }
+      | ^
+  347 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+    at <unknown> (Error: ./components/birthday-message.tsx:346:1)
+    at <unknown> (Error: (./components/birthday-message.tsx:346:1)
+[browser] ./components/birthday-message.tsx:346:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  344 |     </div>
+  345 |   )
+> 346 | }
+      | ^
+  347 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:346:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  344 |     </div>
+  345 |   )
+> 346 | }
+      | ^
+  347 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:346:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  344 |     </div>
+  345 |   )
+> 346 | }
+      | ^
+  347 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  337 |     </div>
+  338 |   )
+> 339 | }
+      | ^
+  340 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  337 |     </div>
+  338 |   )
+> 339 | }
+      | ^
+  340 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  337 |     </div>
+  338 |   )
+> 339 | }
+      | ^
+  340 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  337 |     </div>
+  338 |   )
+> 339 | }
+      | ^
+  340 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  337 |     </div>
+  338 |   )
+> 339 | }
+      | ^
+  340 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  337 |     </div>
+  338 |   )
+> 339 | }
+      | ^
+  340 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  337 |     </div>
+  338 |   )
+> 339 | }
+      | ^
+  340 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  337 |     </div>
+  338 |   )
+> 339 | }
+      | ^
+  340 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  337 |     </div>
+  338 |   )
+> 339 | }
+      | ^
+  340 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+⨯ ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [90m337 |[0m     </div>
+  [90m338 |[0m   )
+[31m[1m>[0m [90m339 |[0m }
+  [90m    |[0m [31m[1m^[0m
+  [90m340 |[0m
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+[browser] Uncaught Error: ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  337 |     </div>
+  338 |   )
+> 339 | }
+      | ^
+  340 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+    at <unknown> (Error: ./components/birthday-message.tsx:339:1)
+    at <unknown> (Error: (./components/birthday-message.tsx:339:1)
+[browser] ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  337 |     </div>
+  338 |   )
+> 339 | }
+      | ^
+  340 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:339:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  337 |     </div>
+  338 |   )
+> 339 | }
+      | ^
+  340 |
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+⨯ ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  [90m38 |[0m   [36mreturn[0m (
+  [90m39 |[0m     <div
+[31m[1m>[0m [90m40 |[0m       className={	ext-center px-[35m6[0m transition-all duration-[35m1000[0m }
+  [90m   |[0m                          [31m[1m^^[0m
+  [90m41 |[0m     >
+  [90m42 |[0m       <div className=[32m"max-w-2xl mx-auto relative cursor-default"[0m>
+  [90m43 |[0m         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+⨯ ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  [90m38 |[0m   [36mreturn[0m (
+  [90m39 |[0m     <div
+[31m[1m>[0m [90m40 |[0m       className={	ext-center px-[35m6[0m transition-all duration-[35m1000[0m }
+  [90m   |[0m                          [31m[1m^^[0m
+  [90m41 |[0m     >
+  [90m42 |[0m       <div className=[32m"max-w-2xl mx-auto relative cursor-default"[0m>
+  [90m43 |[0m         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+⨯ ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  [90m38 |[0m   [36mreturn[0m (
+  [90m39 |[0m     <div
+[31m[1m>[0m [90m40 |[0m       className={	ext-center px-[35m6[0m transition-all duration-[35m1000[0m }
+  [90m   |[0m                          [31m[1m^^[0m
+  [90m41 |[0m     >
+  [90m42 |[0m       <div className=[32m"max-w-2xl mx-auto relative cursor-default"[0m>
+  [90m43 |[0m         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+[browser] Uncaught Error: ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+    at <unknown> (Error: ./components/birthday-message.tsx:40:27)
+    at <unknown> (Error: (./components/birthday-message.tsx:40:27)
+⨯ ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  [90m38 |[0m   [36mreturn[0m (
+  [90m39 |[0m     <div
+[31m[1m>[0m [90m40 |[0m       className={	ext-center px-[35m6[0m transition-all duration-[35m1000[0m }
+  [90m   |[0m                          [31m[1m^^[0m
+  [90m41 |[0m     >
+  [90m42 |[0m       <div className=[32m"max-w-2xl mx-auto relative cursor-default"[0m>
+  [90m43 |[0m         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+[browser] Uncaught Error: ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+    at <unknown> (Error: ./components/birthday-message.tsx:40:27)
+    at <unknown> (Error: (./components/birthday-message.tsx:40:27)
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+⨯ ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  [90m38 |[0m   [36mreturn[0m (
+  [90m39 |[0m     <div
+[31m[1m>[0m [90m40 |[0m       className={	ext-center px-[35m6[0m transition-all duration-[35m1000[0m }
+  [90m   |[0m                          [31m[1m^^[0m
+  [90m41 |[0m     >
+  [90m42 |[0m       <div className=[32m"max-w-2xl mx-auto relative cursor-default"[0m>
+  [90m43 |[0m         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+[browser] Uncaught Error: ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+    at <unknown> (Error: ./components/birthday-message.tsx:40:27)
+    at <unknown> (Error: (./components/birthday-message.tsx:40:27)
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+⨯ ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  [90m38 |[0m   [36mreturn[0m (
+  [90m39 |[0m     <div
+[31m[1m>[0m [90m40 |[0m       className={	ext-center px-[35m6[0m transition-all duration-[35m1000[0m }
+  [90m   |[0m                          [31m[1m^^[0m
+  [90m41 |[0m     >
+  [90m42 |[0m       <div className=[32m"max-w-2xl mx-auto relative cursor-default"[0m>
+  [90m43 |[0m         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+[browser] Uncaught Error: ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+    at <unknown> (Error: ./components/birthday-message.tsx:40:27)
+    at <unknown> (Error: (./components/birthday-message.tsx:40:27)
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+⨯ ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  [90m38 |[0m   [36mreturn[0m (
+  [90m39 |[0m     <div
+[31m[1m>[0m [90m40 |[0m       className={	ext-center px-[35m6[0m transition-all duration-[35m1000[0m }
+  [90m   |[0m                          [31m[1m^^[0m
+  [90m41 |[0m     >
+  [90m42 |[0m       <div className=[32m"max-w-2xl mx-auto relative cursor-default"[0m>
+  [90m43 |[0m         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+[browser] Uncaught Error: ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+    at <unknown> (Error: ./components/birthday-message.tsx:40:27)
+    at <unknown> (Error: (./components/birthday-message.tsx:40:27)
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+⨯ ./app/page.tsx:5:1
+Module not found: Can't resolve '@/components/birthday-message'
+  [90m3 |[0m [36mimport[0m { [33mFloatingBalloons[0m } [36mfrom[0m [32m"@/components/floating-balloons"[0m
+  [90m4 |[0m [36mimport[0m { [33mSparkleStars[0m } [36mfrom[0m [32m"@/components/sparkle-stars"[0m
+[31m[1m>[0m [90m5 |[0m [36mimport[0m { [33mBirthdayMessage[0m } [36mfrom[0m [32m"@/components/birthday-message"[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m
+  [90m7 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mBirthdayPage[0m() {
+  [90m8 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './components/birthday-message' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:5:1
+Module not found: Can't resolve '@/components/birthday-message'
+  [90m3 |[0m [36mimport[0m { [33mFloatingBalloons[0m } [36mfrom[0m [32m"@/components/floating-balloons"[0m
+  [90m4 |[0m [36mimport[0m { [33mSparkleStars[0m } [36mfrom[0m [32m"@/components/sparkle-stars"[0m
+[31m[1m>[0m [90m5 |[0m [36mimport[0m { [33mBirthdayMessage[0m } [36mfrom[0m [32m"@/components/birthday-message"[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m
+  [90m7 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mBirthdayPage[0m() {
+  [90m8 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './components/birthday-message' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[browser] ./app/page.tsx:5:1
+Module not found: Can't resolve '@/components/birthday-message'
+  3 | import { FloatingBalloons } from "@/components/floating-balloons"
+  4 | import { SparkleStars } from "@/components/sparkle-stars"
+> 5 | import { BirthdayMessage } from "@/components/birthday-message"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function BirthdayPage() {
+  8 |   return (
+
+Import map: aliased to relative './components/birthday-message' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+⨯ ./app/page.tsx:5:1
+Module not found: Can't resolve '@/components/birthday-message'
+  [90m3 |[0m [36mimport[0m { [33mFloatingBalloons[0m } [36mfrom[0m [32m"@/components/floating-balloons"[0m
+  [90m4 |[0m [36mimport[0m { [33mSparkleStars[0m } [36mfrom[0m [32m"@/components/sparkle-stars"[0m
+[31m[1m>[0m [90m5 |[0m [36mimport[0m { [33mBirthdayMessage[0m } [36mfrom[0m [32m"@/components/birthday-message"[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m
+  [90m7 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mBirthdayPage[0m() {
+  [90m8 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './components/birthday-message' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:5:1
+Module not found: Can't resolve '@/components/birthday-message'
+  [90m3 |[0m [36mimport[0m { [33mFloatingBalloons[0m } [36mfrom[0m [32m"@/components/floating-balloons"[0m
+  [90m4 |[0m [36mimport[0m { [33mSparkleStars[0m } [36mfrom[0m [32m"@/components/sparkle-stars"[0m
+[31m[1m>[0m [90m5 |[0m [36mimport[0m { [33mBirthdayMessage[0m } [36mfrom[0m [32m"@/components/birthday-message"[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m
+  [90m7 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mBirthdayPage[0m() {
+  [90m8 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './components/birthday-message' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/page.tsx:5:1
+Module not found: Can't resolve '@/components/birthday-message'
+  [90m3 |[0m [36mimport[0m { [33mFloatingBalloons[0m } [36mfrom[0m [32m"@/components/floating-balloons"[0m
+  [90m4 |[0m [36mimport[0m { [33mSparkleStars[0m } [36mfrom[0m [32m"@/components/sparkle-stars"[0m
+[31m[1m>[0m [90m5 |[0m [36mimport[0m { [33mBirthdayMessage[0m } [36mfrom[0m [32m"@/components/birthday-message"[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m
+  [90m7 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mBirthdayPage[0m() {
+  [90m8 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './components/birthday-message' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[browser] Uncaught Error: ./app/page.tsx:5:1
+Module not found: Can't resolve '@/components/birthday-message'
+  3 | import { FloatingBalloons } from "@/components/floating-balloons"
+  4 | import { SparkleStars } from "@/components/sparkle-stars"
+> 5 | import { BirthdayMessage } from "@/components/birthday-message"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function BirthdayPage() {
+  8 |   return (
+
+Import map: aliased to relative './components/birthday-message' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./app/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (Error: (./app/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+[browser] Uncaught Error: ./app/page.tsx:5:1
+Module not found: Can't resolve '@/components/birthday-message'
+  3 | import { FloatingBalloons } from "@/components/floating-balloons"
+  4 | import { SparkleStars } from "@/components/sparkle-stars"
+> 5 | import { BirthdayMessage } from "@/components/birthday-message"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function BirthdayPage() {
+  8 |   return (
+
+Import map: aliased to relative './components/birthday-message' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./app/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (Error: (./app/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+[browser] ./app/page.tsx:5:1
+Module not found: Can't resolve '@/components/birthday-message'
+  3 | import { FloatingBalloons } from "@/components/floating-balloons"
+  4 | import { SparkleStars } from "@/components/sparkle-stars"
+> 5 | import { BirthdayMessage } from "@/components/birthday-message"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function BirthdayPage() {
+  8 |   return (
+
+Import map: aliased to relative './components/birthday-message' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./app/page.tsx:5:1
+Module not found: Can't resolve '@/components/birthday-message'
+  3 | import { FloatingBalloons } from "@/components/floating-balloons"
+  4 | import { SparkleStars } from "@/components/sparkle-stars"
+> 5 | import { BirthdayMessage } from "@/components/birthday-message"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function BirthdayPage() {
+  8 |   return (
+
+Import map: aliased to relative './components/birthday-message' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] Uncaught Error: ./app/page.tsx:5:1
+Module not found: Can't resolve '@/components/birthday-message'
+  3 | import { FloatingBalloons } from "@/components/floating-balloons"
+  4 | import { SparkleStars } from "@/components/sparkle-stars"
+> 5 | import { BirthdayMessage } from "@/components/birthday-message"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function BirthdayPage() {
+  8 |   return (
+
+Import map: aliased to relative './components/birthday-message' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./app/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (Error: (./app/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+[browser] ./app/page.tsx:5:1
+Module not found: Can't resolve '@/components/birthday-message'
+  3 | import { FloatingBalloons } from "@/components/floating-balloons"
+  4 | import { SparkleStars } from "@/components/sparkle-stars"
+> 5 | import { BirthdayMessage } from "@/components/birthday-message"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function BirthdayPage() {
+  8 |   return (
+
+Import map: aliased to relative './components/birthday-message' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+⨯ ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  [90m38 |[0m   [36mreturn[0m (
+  [90m39 |[0m     <div
+[31m[1m>[0m [90m40 |[0m       className={	ext-center px-[35m6[0m transition-all duration-[35m1000[0m }
+  [90m   |[0m                          [31m[1m^^[0m
+  [90m41 |[0m     >
+  [90m42 |[0m       <div className=[32m"max-w-2xl mx-auto relative cursor-default"[0m>
+  [90m43 |[0m         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+⨯ ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  [90m38 |[0m   [36mreturn[0m (
+  [90m39 |[0m     <div
+[31m[1m>[0m [90m40 |[0m       className={	ext-center px-[35m6[0m transition-all duration-[35m1000[0m }
+  [90m   |[0m                          [31m[1m^^[0m
+  [90m41 |[0m     >
+  [90m42 |[0m       <div className=[32m"max-w-2xl mx-auto relative cursor-default"[0m>
+  [90m43 |[0m         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+⨯ ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  [90m38 |[0m   [36mreturn[0m (
+  [90m39 |[0m     <div
+[31m[1m>[0m [90m40 |[0m       className={	ext-center px-[35m6[0m transition-all duration-[35m1000[0m }
+  [90m   |[0m                          [31m[1m^^[0m
+  [90m41 |[0m     >
+  [90m42 |[0m       <div className=[32m"max-w-2xl mx-auto relative cursor-default"[0m>
+  [90m43 |[0m         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] Uncaught Error: ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+    at <unknown> (Error: ./components/birthday-message.tsx:40:27)
+    at <unknown> (Error: (./components/birthday-message.tsx:40:27)
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+⨯ ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  [90m38 |[0m   [36mreturn[0m (
+  [90m39 |[0m     <div
+[31m[1m>[0m [90m40 |[0m       className={	ext-center px-[35m6[0m transition-all duration-[35m1000[0m }
+  [90m   |[0m                          [31m[1m^^[0m
+  [90m41 |[0m     >
+  [90m42 |[0m       <div className=[32m"max-w-2xl mx-auto relative cursor-default"[0m>
+  [90m43 |[0m         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+[browser] Uncaught Error: ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+    at <unknown> (Error: ./components/birthday-message.tsx:40:27)
+    at <unknown> (Error: (./components/birthday-message.tsx:40:27)
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+⨯ ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  [90m38 |[0m   [36mreturn[0m (
+  [90m39 |[0m     <div
+[31m[1m>[0m [90m40 |[0m       className={	ext-center px-[35m6[0m transition-all duration-[35m1000[0m }
+  [90m   |[0m                          [31m[1m^^[0m
+  [90m41 |[0m     >
+  [90m42 |[0m       <div className=[32m"max-w-2xl mx-auto relative cursor-default"[0m>
+  [90m43 |[0m         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+[browser] Uncaught Error: ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx
+
+
+    at <unknown> (Error: ./components/birthday-message.tsx:40:27)
+    at <unknown> (Error: (./components/birthday-message.tsx:40:27)
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
+[browser] ./components/birthday-message.tsx:40:27
+Expected '}', got 'ident'
+  38 |   return (
+  39 |     <div
+> 40 |       className={	ext-center px-6 transition-all duration-1000 }
+     |                          ^^
+  41 |     >
+  42 |       <div className="max-w-2xl mx-auto relative cursor-default">
+  43 |         <div
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/birthday-message.tsx
+    ./app/page.tsx 
